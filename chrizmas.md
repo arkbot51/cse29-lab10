@@ -1,6 +1,6 @@
-#It's Chrizmas!
+# It's Chrizmas!
 Happy Chrizmas
 Merry Christler!
 
-##EEEEEEEE
+## EEEEEEEE
 E.
