@@ -12,6 +12,7 @@ AHHHHHHHHHHHH
 
 ## Fun facts about me
 * I'm a third-year CSE major
-* My favorite color is [<span style="color: #FFFFFF;">green</span>](./green.md)
+* My favorite color is [green](./green.md)
 * My blood type is B
-* I bet you can't find the hidden link in this section
+
+### [Can you hear me or see me?](./see-me.md)
